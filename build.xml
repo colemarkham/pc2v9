@@ -138,7 +138,7 @@
 		<antcall target="jar"/>
 	</target>
 
-    <target name="init" depends="properties, -execgit, -getenv">
+    <target name="init" depends="properties">
         <taskdef resource="com/puppycrawl/tools/checkstyle/ant/checkstyle-ant-task.properties" classpathref="checkstyle.classpath"/>
         <!-- Create the time stamp -->
         <tstamp />
